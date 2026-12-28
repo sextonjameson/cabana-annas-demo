@@ -9,7 +9,7 @@
   /* ------------------------------------------------ Header state on scroll */
   var header = document.querySelector('[data-header]');
   var actionBar = document.querySelector('[data-action-bar]');
-  var hero = document.querySelector('.hero');
+  var hero = document.querySelector('.hero, [data-hero]');
 
   function onScrollState() {
     var y = window.pageYOffset || doc.scrollTop;
